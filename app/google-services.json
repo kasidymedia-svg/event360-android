@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "81128698500",
+    "project_id": "event360-b0180",
+    "storage_bucket": "event360-b0180.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:81128698500:android:4d60e0f24d95bb298148d1",
+        "android_client_info": {
+          "package_name": "com.event360"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtWM83J8CgeIc5SpaGl3aK5fJb1MyTd20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
